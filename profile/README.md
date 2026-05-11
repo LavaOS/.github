@@ -79,7 +79,9 @@ Areas that need help:
 
 - Audio driver
 
-- Filesystem and disk drivers (ext2, FAT32, AHCI, etc...)
+- Filesystem and disk drivers (ext2, FAT32, AHCI, NVME, etc...)
+
+- Real hardware compability
 
 - Write documentation
 
